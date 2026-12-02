@@ -1,0 +1,399 @@
+{
+  "source": "Fatih Municipality – Library Live Occupancy",
+  "source_url": "https://www.fatih.bel.tr/tr/main/kutuphaneler",
+  "captured_from_published_page": "2026-12-02 18:32–18:33 Europe/Istanbul",
+  "retrieved_at": "2026-12-02T18:34:00+03:00",
+  "note": "Latest displayed values are transcribed from the official Fatih Municipality live occupancy page. They are a timestamped capture, not a continuously streaming feed.",
+  "libraries": [
+    {
+      "id": "fatih-merkez",
+      "name": "Fatih Merkez Kütüphanesi",
+      "aliases": [
+        "Fatih Merkez Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:32:00+03:00",
+      "work_desks": {
+        "capacity": 316,
+        "occupied": 302,
+        "available": 14,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 85,
+        "occupied": 68,
+        "available": 17,
+        "waiting": 0
+      }
+    },
+    {
+      "id": "vatan",
+      "name": "Vatan Kütüphanesi",
+      "aliases": [
+        "Vatan Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:33:00+03:00",
+      "work_desks": {
+        "capacity": 288,
+        "occupied": 181,
+        "available": 107,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 52,
+        "occupied": 33,
+        "available": 19,
+        "waiting": 0
+      }
+    },
+    {
+      "id": "darussafaka",
+      "name": "Darüşşafaka Kütüphanesi",
+      "aliases": [
+        "Darüşşafaka Kütüphanesi",
+        "Darusafaka Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:32:00+03:00",
+      "work_desks": {
+        "capacity": 173,
+        "occupied": 43,
+        "available": 130,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 31,
+        "occupied": 13,
+        "available": 18,
+        "waiting": 0
+      }
+    },
+    {
+      "id": "cerrahpasa",
+      "name": "Cerrahpaşa Kütüphanesi",
+      "aliases": [
+        "Cerrahpaşa Kütüphanesi",
+        "Cerrahpasa Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:33:00+03:00",
+      "work_desks": {
+        "capacity": 142,
+        "occupied": 68,
+        "available": 74,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 21,
+        "occupied": 9,
+        "available": 12,
+        "waiting": 0
+      }
+    },
+    {
+      "id": "topkapi",
+      "name": "Topkapı Kütüphanesi",
+      "aliases": [
+        "Topkapı Kütüphanesi",
+        "Topkapi Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:32:00+03:00",
+      "work_desks": {
+        "capacity": 180,
+        "occupied": 105,
+        "available": 75,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 23,
+        "occupied": 19,
+        "available": 4,
+        "waiting": 0
+      }
+    },
+    {
+      "id": "kalenderhane",
+      "name": "Kalenderhane Kütüphanesi",
+      "aliases": [
+        "Kalenderhane Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:33:00+03:00",
+      "work_desks": {
+        "capacity": 228,
+        "occupied": 97,
+        "available": 131,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 18,
+        "occupied": 6,
+        "available": 12,
+        "waiting": 0
+      }
+    },
+    {
+      "id": "karagumruk",
+      "name": "Karagümrük Kütüphanesi",
+      "aliases": [
+        "Karagümrük Kütüphanesi",
+        "Karagumruk Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:32:00+03:00",
+      "work_desks": {
+        "capacity": 74,
+        "occupied": 11,
+        "available": 63,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 8,
+        "occupied": 1,
+        "available": 7,
+        "waiting": 0
+      }
+    },
+    {
+      "id": "kadirga",
+      "name": "Kadırga Kütüphanesi",
+      "aliases": [
+        "Kadırga Kütüphanesi",
+        "Kadirga Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:33:00+03:00",
+      "work_desks": {
+        "capacity": 134,
+        "occupied": 17,
+        "available": 117,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 12,
+        "occupied": 5,
+        "available": 7,
+        "waiting": 0
+      }
+    },
+    {
+      "id": "vani-dergahi",
+      "name": "Vani Dergahı Kütüphanesi",
+      "aliases": [
+        "Vani Dergahı Kütüphanesi",
+        "Vani Dergahi Kütüphanesi",
+        "Vani Dergâhı Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:33:00+03:00",
+      "work_desks": {
+        "capacity": 76,
+        "occupied": 29,
+        "available": 47,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 7,
+        "occupied": 5,
+        "available": 2,
+        "waiting": 0
+      }
+    },
+    {
+      "id": "kariye-refik-halid",
+      "name": "Kariye Refik Halid Karay Kütüphanesi",
+      "aliases": [
+        "Kariye Refik Halid Karay Kütüphanesi",
+        "Kariye Kütüphanesi"
+      ],
+      "last_updated": "2026-12-02T18:32:00+03:00",
+      "work_desks": {
+        "capacity": 100,
+        "occupied": 15,
+        "available": 85,
+        "waiting": 0
+      },
+      "computer_desks": {
+        "capacity": 12,
+        "occupied": 7,
+        "available": 5,
+        "waiting": 0
+      }
+    }
+  ],
+  "observations": [
+    {
+      "libraryId": "fatih-merkez",
+      "sourceUpdatedAt": "2026-12-02T09:27:00+03:00",
+      "workOccupied": 139,
+      "workCapacity": 316,
+      "computerOccupied": 33,
+      "computerCapacity": 86,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "vatan",
+      "sourceUpdatedAt": "2026-12-02T09:27:00+03:00",
+      "workOccupied": 29,
+      "workCapacity": 288,
+      "computerOccupied": 11,
+      "computerCapacity": 52,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "darussafaka",
+      "sourceUpdatedAt": "2026-12-02T09:27:00+03:00",
+      "workOccupied": 4,
+      "workCapacity": 173,
+      "computerOccupied": 5,
+      "computerCapacity": 31,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "cerrahpasa",
+      "sourceUpdatedAt": "2026-12-02T09:27:00+03:00",
+      "workOccupied": 12,
+      "workCapacity": 142,
+      "computerOccupied": 1,
+      "computerCapacity": 21,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "topkapi",
+      "sourceUpdatedAt": "2026-12-02T09:27:00+03:00",
+      "workOccupied": 20,
+      "workCapacity": 180,
+      "computerOccupied": 2,
+      "computerCapacity": 25,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "kalenderhane",
+      "sourceUpdatedAt": "2026-12-02T09:28:00+03:00",
+      "workOccupied": 12,
+      "workCapacity": 228,
+      "computerOccupied": 1,
+      "computerCapacity": 18,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "karagumruk",
+      "sourceUpdatedAt": "2026-12-02T09:27:00+03:00",
+      "workOccupied": 0,
+      "workCapacity": 74,
+      "computerOccupied": 0,
+      "computerCapacity": 8,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "kadirga",
+      "sourceUpdatedAt": "2026-12-02T09:28:00+03:00",
+      "workOccupied": 0,
+      "workCapacity": 134,
+      "computerOccupied": 0,
+      "computerCapacity": 12,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "vani-dergahi",
+      "sourceUpdatedAt": "2026-12-02T09:27:00+03:00",
+      "workOccupied": 0,
+      "workCapacity": 76,
+      "computerOccupied": 0,
+      "computerCapacity": 7,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "kariye-refik-halid",
+      "sourceUpdatedAt": "2026-12-02T09:27:00+03:00",
+      "workOccupied": 1,
+      "workCapacity": 100,
+      "computerOccupied": 0,
+      "computerCapacity": 12,
+      "origin": "Official Fatih Municipality page snapshot captured earlier on 2 December 2026"
+    },
+    {
+      "libraryId": "fatih-merkez",
+      "sourceUpdatedAt": "2026-12-02T18:32:00+03:00",
+      "workOccupied": 302,
+      "workCapacity": 316,
+      "computerOccupied": 68,
+      "computerCapacity": 85,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    },
+    {
+      "libraryId": "vatan",
+      "sourceUpdatedAt": "2026-12-02T18:33:00+03:00",
+      "workOccupied": 181,
+      "workCapacity": 288,
+      "computerOccupied": 33,
+      "computerCapacity": 52,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    },
+    {
+      "libraryId": "darussafaka",
+      "sourceUpdatedAt": "2026-12-02T18:32:00+03:00",
+      "workOccupied": 43,
+      "workCapacity": 173,
+      "computerOccupied": 13,
+      "computerCapacity": 31,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    },
+    {
+      "libraryId": "cerrahpasa",
+      "sourceUpdatedAt": "2026-12-02T18:33:00+03:00",
+      "workOccupied": 68,
+      "workCapacity": 142,
+      "computerOccupied": 9,
+      "computerCapacity": 21,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    },
+    {
+      "libraryId": "topkapi",
+      "sourceUpdatedAt": "2026-12-02T18:32:00+03:00",
+      "workOccupied": 105,
+      "workCapacity": 180,
+      "computerOccupied": 19,
+      "computerCapacity": 23,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    },
+    {
+      "libraryId": "kalenderhane",
+      "sourceUpdatedAt": "2026-12-02T18:33:00+03:00",
+      "workOccupied": 97,
+      "workCapacity": 228,
+      "computerOccupied": 6,
+      "computerCapacity": 18,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    },
+    {
+      "libraryId": "karagumruk",
+      "sourceUpdatedAt": "2026-12-02T18:32:00+03:00",
+      "workOccupied": 11,
+      "workCapacity": 74,
+      "computerOccupied": 1,
+      "computerCapacity": 8,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    },
+    {
+      "libraryId": "kadirga",
+      "sourceUpdatedAt": "2026-12-02T18:33:00+03:00",
+      "workOccupied": 17,
+      "workCapacity": 134,
+      "computerOccupied": 5,
+      "computerCapacity": 12,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    },
+    {
+      "libraryId": "vani-dergahi",
+      "sourceUpdatedAt": "2026-12-02T18:33:00+03:00",
+      "workOccupied": 29,
+      "workCapacity": 76,
+      "computerOccupied": 5,
+      "computerCapacity": 7,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    },
+    {
+      "libraryId": "kariye-refik-halid",
+      "sourceUpdatedAt": "2026-12-02T18:32:00+03:00",
+      "workOccupied": 15,
+      "workCapacity": 100,
+      "computerOccupied": 7,
+      "computerCapacity": 12,
+      "origin": "Official Fatih Municipality live occupancy page, captured 2 Dec 2026"
+    }
+  ]
+}
